@@ -1,13 +1,9 @@
-N1 단어장 PWA
+N1 단어장 PWA (v5)
 
-PWA는 https 주소에 올려야 설치돼요 (파일을 폰에 그냥 열면 안 돼요).
-가장 쉬운 방법 중 하나:
- - Netlify Drop (app.netlify.com/drop): 이 폴더를 통째로 끌어다 놓으면 https 주소가 생겨요.
- - GitHub Pages / Cloudflare Pages도 같은 방식으로 쓸 수 있어요.
+GitHub Pages에 올리는 방법
+ 1) 저장소(Public)의 파일을 이 폴더 안 파일 7개로 교체해서 올려요 (index.html이 저장소 맨 위에 있어야 해요).
+ 2) Settings > Pages > Deploy from a branch > main / (root) > Save
+ 3) 폰 크롬에서 주소를 열고 메뉴(⋮) > "앱 설치"
 
-설치 (안드로이드 크롬):
- 1) 올린 주소를 크롬으로 열고 한 번 끝까지 로딩해요.
- 2) 메뉴(⋮) > "앱 설치" (또는 "홈 화면에 추가")를 눌러요.
- 3) 이후에는 비행기 모드에서도 열려요.
-
-내용을 바꿔 다시 올릴 때는 sw.js의 CACHE 이름(n1-vocab-v1)을 v2처럼 바꿔야 폰에 새 버전이 반영돼요.
+이미 설치한 앱은 한 번 열었다가 닫고 다시 열면 새 버전으로 바뀌어요 (sw.js의 v5 덕분).
+다음에 내용을 바꿔 올릴 때는 sw.js의 n1-vocab-v5를 v6처럼 올려주세요.
